@@ -1,0 +1,22 @@
+## Netherite
+
+- Crystalized Netherite (Amethyst affix)
+    - ???
+- Golden Netherite (Gold affix)
+    - Makes Piglins passive
+- Blazing Netherite (Blaze Rod affix)
+    - Sets attackers on fire
+- Ghastly Netherite (Ghast Tear affix)
+    - ???
+- Enderic Netherite (Eye of Ender affix)
+    - Gives Night Vision in dark areas
+- Crying Netherite (Crying Obsidian affix)
+    - ???
+- Echoing Netherite (Echo Shard affix)
+    - Muffles the player's vibrations
+- Aquatic Netherite (Heart of the Sea affix)
+    - Gives Conduit Power when underwater
+- Starry Netherite (Nether Star affix)
+    - Chestplate can be charged with Totem of Undyings, eliminating the need to carry them in the off-hand
+- Draconic Netherite (Dragon Egg affix)
+    - Chestplate has an integrated elytra
